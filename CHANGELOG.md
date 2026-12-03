@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.2]
+
+Patch release that picks up wagtail-block-ids 0.2.1.
+
+### Fixed
+
+- Requires [wagtail-block-ids 0.2.1](https://github.com/lincolnloop/wagtail-block-ids/releases/tag/v0.2.1),
+  so blocks that loop over a list in Python (usually in `get_context`) behave the same
+  in inspect previews as on the live site. Before, the loop yielded a marking proxy
+  instead of the item, which raised `AttributeError` on `setattr` and broke `is None`
+  checks.
+
 ## [0.2.1]
 
 ### Changed
@@ -101,7 +113,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Preview-only DOM attributes (`data-block-id`, `data-block-type`, `data-block-label`) and admin JSON API for the block map.
 - Support for Django 4.2+ and Wagtail 5, 6, and 7 (Python 3.12+).
 
-[Unreleased]: https://github.com/lincolnloop/wagtail-inspect/compare/v0.2.1...HEAD
+[Unreleased]: https://github.com/lincolnloop/wagtail-inspect/compare/v0.2.2...HEAD
+[0.2.2]: https://github.com/lincolnloop/wagtail-inspect/compare/v0.2.1...v0.2.2
 [0.2.1]: https://github.com/lincolnloop/wagtail-inspect/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/lincolnloop/wagtail-inspect/compare/v0.1.1...v0.2.0
 [0.1.1]: https://github.com/lincolnloop/wagtail-inspect/compare/v0.1.0...v0.1.1

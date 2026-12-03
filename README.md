@@ -23,23 +23,23 @@ To use **wagtail-inspect** in your own Wagtail project (not the demo `testprojec
 
 ```bash
 pip install \
-  "wagtail-block-ids @ git+https://github.com/lincolnloop/wagtail-block-ids@v0.2.0" \
-  "wagtail-inspect @ git+https://github.com/lincolnloop/wagtail-inspect@v0.2.1"
+  "wagtail-block-ids @ git+https://github.com/lincolnloop/wagtail-block-ids@v0.2.1" \
+  "wagtail-inspect @ git+https://github.com/lincolnloop/wagtail-inspect@v0.2.2"
 ```
 
 The same two lines work in a `requirements.txt`. In a [uv](https://docs.astral.sh/uv/) project:
 
 ```bash
-uv add git+https://github.com/lincolnloop/wagtail-block-ids --tag v0.2.0
-uv add git+https://github.com/lincolnloop/wagtail-inspect --tag v0.2.1
+uv add git+https://github.com/lincolnloop/wagtail-block-ids --tag v0.2.1
+uv add git+https://github.com/lincolnloop/wagtail-inspect --tag v0.2.2
 ```
 
 **Wheel from a GitHub Release** — Each [release](https://github.com/lincolnloop/wagtail-inspect/releases) includes build assets: download **`wagtail_inspect-<version>-py3-none-any.whl`** (or the `.tar.gz` sdist), and install it with wagtail-block-ids from its tag as above:
 
 ```bash
 pip install \
-  "wagtail-block-ids @ git+https://github.com/lincolnloop/wagtail-block-ids@v0.2.0" \
-  /path/to/wagtail_inspect-0.2.1-py3-none-any.whl
+  "wagtail-block-ids @ git+https://github.com/lincolnloop/wagtail-block-ids@v0.2.1" \
+  /path/to/wagtail_inspect-0.2.2-py3-none-any.whl
 ```
 
 **Wheel from CI** — Successful runs of the **CI** workflow upload a **`dist`** artifact containing the same wheel and sdist; download it from the run’s **Summary** tab if you need a build that is not yet tagged.

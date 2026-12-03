@@ -1,6 +1,6 @@
 [project]
 name = "wagtail-inspect"
-version = "0.2.1"
+version = "0.2.2"
 description = "Block inspection tools for the Wagtail CMS preview panel"
 readme = "README.md"
 license = { text = "BSD-3-Clause" }
@@ -27,7 +27,7 @@ classifiers = [
   "Topic :: Internet :: WWW/HTTP :: Dynamic Content",
 ]
 requires-python = ">=3.12"
-dependencies = ["django>=4.2", "wagtail>=5.0,<9", "wagtail-block-ids>=0.2.0"]
+dependencies = ["django>=4.2", "wagtail>=5.0,<9", "wagtail-block-ids>=0.2.1"]
 
 [project.optional-dependencies]
 testing = [
@@ -49,9 +49,9 @@ Repository = "https://github.com/lincolnloop/wagtail-inspect"
 Changelog = "https://github.com/lincolnloop/wagtail-inspect/blob/main/CHANGELOG.md"
 "Bug Tracker" = "https://github.com/lincolnloop/wagtail-inspect/issues"
 
-# From GitHub until wagtail-block-ids 0.2.0 is on PyPI; then drop this block.
+# From GitHub until wagtail-block-ids 0.2.1 is on PyPI; then drop this block.
 [tool.uv.sources]
-wagtail-block-ids = { git = "https://github.com/lincolnloop/wagtail-block-ids", tag = "v0.2.0" }
+wagtail-block-ids = { git = "https://github.com/lincolnloop/wagtail-block-ids", tag = "v0.2.1" }
 
 [build-system]
 requires = ["uv_build>=0.10.11,<0.11.0"]
@@ -80,7 +80,7 @@ deps =
     wagtail6: wagtail>=6.0,<7.0
     wagtail7: wagtail>=7.0,<8.0
     wagtail8: wagtail>=8.0,<9.0
-    wagtail-block-ids @ git+https://github.com/lincolnloop/wagtail-block-ids@v0.2.0
+    wagtail-block-ids @ git+https://github.com/lincolnloop/wagtail-block-ids@v0.2.1
     coverage[toml]>=7.0
     pytest>=8.0
     pytest-django>=4.0
